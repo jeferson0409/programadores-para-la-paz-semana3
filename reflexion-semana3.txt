@@ -1,0 +1,1 @@
+Mantener un registro de cambios con herramientas como Git es fundamental porque permite rastrear modificaciones, colaborar simultáneamente, revertir errores y mantener la integridad del código fuente. Facilita la creación de ramas de funciones aisladas, lo que incrementa la seguridad al trabajar, agiliza la entrega de software y mejora la coordinación en equipos
